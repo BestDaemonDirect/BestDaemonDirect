@@ -35,6 +35,15 @@ I enjoy buiding web applications, automating processes and systems
 - API development
 - Application reliability
 
+🚀 **My Projects**
+
+<p align="center">
+  <a href="https://github.com/BestDaemonDirect/pmvk-adisteme-kz">
+    <img src="https://opengraph.githubassets.com/1/BestDaemonDirect/pmvk-adisteme-kz" width="400">
+  </a>
+</p>
+
+
 📫 **Contact**
 - Github: https://github.com/BestDaemonDirect
 
